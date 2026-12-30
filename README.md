@@ -131,8 +131,6 @@ curl -s https://tron-rpc.publicnode.com/wallet/triggerconstantcontract \
 
 `constant_result` holds the text in hex. `creation_tx` in the data is the transaction that made the contract, and every explorer shows it.
 
-To check any wallet or token in the browser: [tronergy.io/tron-address-check](https://tronergy.io/tron-address-check).
-
 ## Use the data
 
 ```python
@@ -148,7 +146,7 @@ In a shop or a bot, accept a payment only when the contract is the real one. Do 
 | Field | Meaning |
 | --- | --- |
 | `name`, `symbol` | What the contract answers. It can hold strange letters or a web address (`name_has_web_address`). Do not open such an address |
-| `kind` | `same`: the name itself. `lookalike`: another spelling, such as UDST or letters of another alphabet |
+| `kind` | `same`: the name itself. `lookalike`: another spelling, such as UDST, letters of another alphabet or invisible characters |
 | `matches_now` | `false` when the contract has changed its name since. The row stays |
 | `names_seen` | Each name with the first and last day we read it (JSON only) |
 | `created_at`, `creation_tx` | The transaction that made the contract. Empty when another contract made it or the node did not say |
