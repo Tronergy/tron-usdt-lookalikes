@@ -1,6 +1,61 @@
-{"addresses": [
- {"address": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC", "why": "The address of private key number 1, which everybody can know."},
- {"address": "TY2YRt63pM7YorXV8WNpfb3qQyvyTZzzuC", "why": "A key in the owner permission of TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC."},
- {"address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH", "why": "The first address of a recovery phrase that is printed in developer manuals."},
- {"address": "TUmdykWXNWHbRk3V4wFGKGHKMdh6jHzijm", "why": "The key in the owner permission of TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH."}
-]}
+{
+ "updated": "2026-12-30T23:16:12Z",
+ "addresses": [
+  {
+   "address": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+   "why": "The address of private key number 1, which everybody can know.",
+   "type": "wallet",
+   "owner_threshold": 2,
+   "owner_keys": [
+    {
+     "address": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+     "weight": 1
+    },
+    {
+     "address": "TY2YRt63pM7YorXV8WNpfb3qQyvyTZzzuC",
+     "weight": 1
+    }
+   ],
+   "checked_at": "2026-12-30T23:16:12Z"
+  },
+  {
+   "address": "TY2YRt63pM7YorXV8WNpfb3qQyvyTZzzuC",
+   "why": "A key in the owner permission of TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC.",
+   "type": "wallet",
+   "owner_threshold": 1,
+   "owner_keys": [
+    {
+     "address": "TY2YRt63pM7YorXV8WNpfb3qQyvyTZzzuC",
+     "weight": 1
+    }
+   ],
+   "checked_at": "2026-12-30T23:16:12Z"
+  },
+  {
+   "address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+   "why": "The first address of a recovery phrase that is printed in developer manuals.",
+   "type": "wallet",
+   "owner_threshold": 1,
+   "owner_keys": [
+    {
+     "address": "TUmdykWXNWHbRk3V4wFGKGHKMdh6jHzijm",
+     "weight": 1
+    }
+   ],
+   "checked_at": "2026-12-30T23:16:12Z"
+  },
+  {
+   "address": "TUmdykWXNWHbRk3V4wFGKGHKMdh6jHzijm",
+   "why": "The key in the owner permission of TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH.",
+   "type": "wallet",
+   "owner_threshold": 1,
+   "owner_keys": [
+    {
+     "address": "TUmdykWXNWHbRk3V4wFGKGHKMdh6jHzijm",
+     "weight": 1
+    }
+   ],
+   "checked_at": "2026-12-30T23:16:12Z"
+  }
+ ]
+}
