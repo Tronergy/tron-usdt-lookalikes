@@ -1,0 +1,13 @@
+name: Correct a row or add a token
+description: Something in the list is wrong, needs an explanation, or is missing
+body:
+  - type: input
+    id: contract
+    attributes: { label: Contract address, placeholder: T... }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change, and where can others check it?
+      description: A transaction, a page of the project or an answer of the contract. No names of people, no private keys, no recovery phrases.
+    validations: { required: true }

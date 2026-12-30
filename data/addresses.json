@@ -1,0 +1,6 @@
+{"addresses": [
+ {"address": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC", "why": "The address of private key number 1, which everybody can know."},
+ {"address": "TY2YRt63pM7YorXV8WNpfb3qQyvyTZzzuC", "why": "A key in the owner permission of TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC."},
+ {"address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH", "why": "The first address of a recovery phrase that is printed in developer manuals."},
+ {"address": "TUmdykWXNWHbRk3V4wFGKGHKMdh6jHzijm", "why": "The key in the owner permission of TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH."}
+]}
