@@ -11,9 +11,9 @@ TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t
 [Tether names it on its own page](https://tether.to/en/supported-protocols/). Every contract on TRON can answer any name it likes, and the network does not check it. This list holds the contracts that answer "USDT" or "Tether", or a spelling that looks like it, at another address. A script reads them from the chain every day.
 
 <!-- table:start -->
-**115 tokens** on 2026-12-30, from 1,941 token contracts read at block 89,332,897.
+**120 tokens** on 2026-12-31, from 1,955 token contracts read at block 89,348,349.
 
-### 70 answer the name USDT or Tether
+### 74 answer the name USDT or Tether
 
 | Contract | Name | Symbol | Decimals | Created | Holders | Transfers in 30 days |
 | --- | --- | --- | ---: | --- | ---: | ---: |
@@ -25,29 +25,32 @@ TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t
 | `TSjtXKXkzja6fQdniBY5fgWFRHvSfbVgiw` | Tether USDT | USDT | 6 | 2026-08-17 | 200 or more | 200 or more |
 | `TTWTMq3jRedLJ8paJLCKvFTgkteSNdSiEy` | USDT | Tether | 6 | 2026-07-29 | 200 or more | 200 or more |
 | `TWdDCG3AVHkb7ej8APRtzjEqsTekTfFJNr` | Tether | USDT | 6 | 2026-08-01 | 200 or more | 200 or more |
-| `TXenxWkADkZPE2gVvMydhjNfJVg7rp92Pz` | USDT | USDT | 18 | 2026-08-05 | 200 or more | 154 |
+| `TXenxWkADkZPE2gVvMydhjNfJVg7rp92Pz` | USDT | USDT | 18 | 2026-08-05 | 200 or more | 153 |
 | `TMCuMm36NpRz4xPRVyxxcyAkSWnVWtwx2o` | Fake USDT | USDT | 6 | 2025-07-03 | 116 | 142 |
 | `TR7h5dcPnNJUiARszAuv83voQucJsQLj6t` | TetlerUSD | USDT | 6 |  | 86 | 108 |
 | `TVxm1jHJDpQxpc9CwStRDsYu3iN2ivaT9E` | USDT | USDT | 6 | 2026-12-06 | 66 | 86 |
-| `TB4ziMXwNpQYCYHvRQoyHFdDdPn3RMdFsS` | Tether USDT | USDT | 6 | 2026-08-17 | 200 or more | 76 |
-| `TAKio6zSz28D3brci7hoZCkC1wyxeC3cgN` | Tether USD | USDT | 6 | 2026-12-06 | 13 | 61 |
+| `TUs5V8k6qGCKXL4Erw9ZL58iosTNQYPWCu` | Tether USD | USDT | 18 | 2026-02-25 | 200 or more | 82 |
+| `TB4ziMXwNpQYCYHvRQoyHFdDdPn3RMdFsS` | Tether USDT | USDT | 6 | 2026-08-17 | 200 or more | 74 |
+| `TAKio6zSz28D3brci7hoZCkC1wyxeC3cgN` | Tether USD | USDT | 6 | 2026-12-06 | 13 | 63 |
 | `TWY6kJ7JCGFGvtZDXUZhqEVf291RSbzmox` | USDT | USDT | 6 | 2026-12-09 | 12 | 57 |
 | `TRKbVQ7cRB59tBDabjHngWXGktn15yCVs6` | Tether USD | USDT | 6 | 2026-08-24 | 49 | 45 |
 | `TCMTW7amkfSK8oP4qtULUwNvVqHqwKuQ1j` | USDT | USDT | 6 | 2026-07-29 | 28 | 40 |
 | `TGpXskEbEqgXv3U8PmYkhrXV6irX1eiwLZ` | USDT | USDT | 18 | 2026-10-06 | 122 | 38 |
-| `TR7NKZVUjuK6udGYNPoCAwpsshD8fhLj6t` | Tether USD | USDT | 18 |  | 37 | 37 |
+| `TR7NKZVUjuK6udGYNPoCAwpsshD8fhLj6t` | Tether USD | USDT | 18 |  | 37 | 34 |
 | `TRX99ppZViToizLUwTsomzb7StTXnBDosL` | USDT | Tether | 6 | 2026-08-11 | 133 | 31 |
-| `TNhpGYQfQjfCMFk8SEfR7r44rKf6tZHwcB` | Tether USD | USDT | 6 | 2026-08-25 | 41 | 25 |
+| `TNhpGYQfQjfCMFk8SEfR7r44rKf6tZHwcB` | Tether USD | USDT | 6 | 2026-08-25 | 41 | 28 |
 | `TK9xayPtJnVqM4MpfsTaTCuQkWNaiGXYQs` | Tether USD | USDT | 18 |  | 10 | 17 |
 | `TY6ubgCmpr8KFT4e8mwtTwamfkrBg2sves` | USDT | USDT | 6 | 2026-08-14 | 28 | 14 |
 | `TG8hUGNzANE1LeaBjrs9Ubr4CkeNCVh1LW` | USDT | USDT | 18 | 2026-08-06 | 200 or more | 8 |
 | `TSfjknDs67ojM6xvY5EPrjQST8kJ5U4Gaq` | Tether USDT | USDT | 6 | 2026-12-18 | 5 | 8 |
 | `TGpfvmUP8Lb2wBN1SHRubntHecZsrE3xkG` | Tether USDT | USDT | 6 | 2026-12-06 | 3 | 5 |
+| `TJCDneQevgfGFkU1rpCxVofksbeiGLhMCi` | Tether | USDT | 6 | 2026-08-16 | 200 or more | 4 |
 | `TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG` | Tether USD | USDT | 6 | 2026-11-07 | 200 or more | 3 |
 | `THVXruETS1mt5U67ENhxtxRePV4zeQyT6v` | Tether USD | USDT | 6 | 2026-11-07 | 18 | 3 |
 | `TYpuvhVcY5ScY1QSqm9rETh8UwjDQf8tG9` | USDT | USDT | 6 | 2026-05-26 | 114 | 2 |
 | `THGyzV9A8hHAEdqgMiioMy5aYxkWUEdTRo` | Tether | USDT | 18 | 2026-08-09 | 40 | 2 |
 | `THrebKk2xa2AVNxuGYymgdi1ZMjgtREnkS` | USDT | Tether | 6 | 2026-09-03 | 16 | 2 |
+| `TB4FvrzqNAWf4U8ebJq4uawgGKwXuFLfCa` | USDT | USDT | 6 | 2026-08-03 | 200 or more | 1 |
 | `TLMRyoRTCetaz8HK1gLqq4N1feGHoqLriQ` | Tether USD | USDT | 6 | 2025-03-05 | 200 or more | 1 |
 | `TR7rZNkes6BZWrx3W9YcnnT3KrbaW8ANLE` | Tether USD | USDT | 18 | 2022-02-14 | 200 or more | 1 |
 | `TSRiLNPi4LaSKpCQS17Y8ipFdYvwBFozxy` | USDT Token | USDT | 6 | 2022-10-04 | 81 | 1 |
@@ -82,13 +85,14 @@ TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t
 | `TChhXsLkt1jmR6MSsgitmeMnWg4Ae6ZhSg` | Tether USD | USDT | 18 | 2022-02-03 | 4 | 0 |
 | `TS575p6gUyuaDLbtBwjF8EkLrWPoEgxy8Y` | Tether USD | USDT | 6 | 2026-08-18 | 4 | 0 |
 | `TVvYrATgDpiLiec58T4gDKiHUchSChNC78` | Tether USD | USDT | 6 | 2026-05-31 | 4 | 0 |
+| `TWEhiUBzrFB2z7F5uGp6mDrWLZj8qTB6Fw` | Tether USD | USDT | 6 | 2024-05-03 | 4 | 0 |
 | `TGaR88NHGrTdXS8HCKbuHmgjuKNPVBrBti` | Tether USD | USDT | 6 | 2026-10-14 | 3 | 0 |
 | `TKGXNCJ1ecYqtxJ1iQVEkvNX4vP1PST3ru` | USDT | USDT | 6 | 2026-08-19 | 3 | 0 |
 | `TNAY3ucDn94sUdtNddG5RJt4QZMYgLLj6t` | Tether USDT | USDT | 6 |  | 3 | 0 |
 | `TR3FkJUBD5AChEdJgJ5o9LYPhTjMwqABSP` | Tether USDT | USDT | 6 | 2026-05-25 | 3 | 0 |
 | `TYh8gZEVeByfzPb8BGevUdQK2v5Nyr33Tw` | USDT | USDT | 6 | 2026-10-06 | 3 | 0 |
 
-### 45 use a changed spelling
+### 46 use a changed spelling
 
 | Contract | Name | Symbol | Decimals | Created | Holders | Transfers in 30 days |
 | --- | --- | --- | ---: | --- | ---: | ---: |
@@ -96,11 +100,11 @@ TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t
 | `TSUo5q9CqEroUWU86vguiiDupnsU9REayM` | Tethcr US.. | UDST | 8 | 2026-11-17 | 200 or more | 200 or more |
 | `TVFFMr8ptkymEt6MdQ1i9NPZqn7W6RXkg8` | Tethor USD | USD | 6 | 2026-10-24 | 200 or more | 200 or more |
 | `TE2zWXxHZEWvG2fyV8tMLdHVAVgfA6CjLg` | USDŦ | USDŦ | 6 | 2026-12-05 | 11 | 200 or more |
-| `TL5ZiLhLBdFczRaeWH7ojikejWk3wjCc7o` | TetherAsset | USDT 人 | 18 |  | 200 or more | 188 |
-| `TERW5xjPEXKKAhAVcE4VnuH6TbT1ofFixb` | Tethcr US.. | U SDT | 6 | 2025-08-23 | 200 or more | 88 |
+| `TL5ZiLhLBdFczRaeWH7ojikejWk3wjCc7o` | TetherAsset | USDT 人 | 18 |  | 200 or more | 191 |
+| `TERW5xjPEXKKAhAVcE4VnuH6TbT1ofFixb` | Tethcr US.. | U SDT | 6 | 2025-08-23 | 200 or more | 87 |
 | `TG1yJ5yME4k1A2bCH6dXcYWauD8QTwjWhc` | UDST | UDST | 18 | 2026-12-01 | 19 | 79 |
 | `TH4YkZRMwwknwCF1DrT9Vsr4gWBZ81NtJk` | UDST | UDST | 18 | 2026-11-26 | 136 | 74 |
-| `TXGctX9sQY8BHVFRnmdn1bXowNewWG6HKa` | T e t h e r U S D | U S D T | 6 | 2025-03-10 | 200 or more | 34 |
+| `TXGctX9sQY8BHVFRnmdn1bXowNewWG6HKa` | T e t h e r U S D | U S D T | 6 | 2025-03-10 | 200 or more | 35 |
 | `TPnQ6UidybDKq7id8pqtsbnWYxsu9yJj9j` | UDST | UDST | 18 | 2026-06-15 | 146 | 12 |
 | `TWQxfLTnVoSZ4F2XKAGaep7j2zXyEdgM6B` | Tother US.. | U'SDT | 17 | 2025-12-17 | 200 or more | 11 |
 | `TWxByj9sa7exY6yKX6Y6A1qUVk5WzPLj6t` | Tron Stablecoin | UDST | 6 |  | 4 | 8 |
@@ -109,6 +113,7 @@ TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t
 | `TNdutJ3omJ3xpxkxrtuHPau9uThxkbLJY2` | 𝖴𝖲𝖣𝖳 | 𝖴𝖲𝖣𝖳 | 6 | 2022-02-18 | 200 or more | 2 |
 | `THPqntHX2xRetqC9JZby5kKfJLSgx9J4u9` | Tather US𝖣 | US𝖣𝖳 | 18 | 2022-03-30 | 200 or more | 1 |
 | `TA9NQbBZPdTDMsbbjbghsucpsH4N6TLAC1` | Tethor US.. | U SDT | 18 | 2025-10-26 | 200 or more | 0 |
+| `TANHG5SgZTGjWkXKCb43UKHCqsn2kWfYRq` | U SDT | U SDT | 18 | 2025-09-19 | 200 or more | 0 |
 | `TCCDahthn6o2igYvwzvpoD396zZYc2xY5n` | Tathor | 𝗨𝗦𝗗𝗧 | 18 | 2022-02-09 | 200 or more | 0 |
 | `TEuAeiGrhWE2pMzPuSXFHJmPH8Hwocds1Q` | 𝖴𝖲𝖣𝖳 Token | 𝖴𝖲𝖣𝖳 | 6 | 2022-03-18 | 200 or more | 0 |
 | `TFzd1pbLHFynhWZHroQfmKFimz696rQVjE` | Tathar US𝖣 | US𝖣𝖳 | 6 | 2022-03-23 | 200 or more | 0 |
