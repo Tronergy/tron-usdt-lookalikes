@@ -157,6 +157,8 @@ curl -s https://tron-rpc.publicnode.com/wallet/triggerconstantcontract \
 
 `constant_result` holds the text in hex. `creation_tx` in the data is the transaction that made the contract, and every explorer shows it.
 
+To check any wallet or token in the browser: [tronergy.io/tron-address-check](https://tronergy.io/tron-address-check).
+
 ## Use the data
 
 ```python
